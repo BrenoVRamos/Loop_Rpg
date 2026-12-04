@@ -1,0 +1,20 @@
+# Sistema Operacional e Editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python / Ferramentas locais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PDFs e builds temporários
+*.pdf
+dist/
+build/
